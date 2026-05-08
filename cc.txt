@@ -1,0 +1,2 @@
+Cloud Computing gives the users computing power without handeling the hardware.
+There are multiple types of cloud services like SAAS, PASS, IAAS, etc
